@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "kid": "upd-2026-1",
+  "payload": "{\"version\":\"0.2.1\",\"releasedAt\":\"2026-12-02T01:30:48.128Z\",\"notes\":\"First public beta of Ember Studio.\\n\\n- A new launch: the Ember flame ignites and burns away to reveal the app.\\n- Make videos from an idea: research, script, voice, build, review, export, package.\\n- Styles: ItsShrey Repo Review, Aviator AI Reels, 3D Explainer Short, Blocky Story Shorts, Stick Figure Stories.\\n- Brain Dump, Idea Canvas, Retention optimiser, the Forge, sound effects, several channels at once.\\n- Premium members of Build with Shrey sign in with Skool.\",\"url\":\"https://github.com/CptNoobs/ember-releases/releases/download/v0.2.1/Ember-Studio-Setup-0.2.1.exe\",\"size\":336608856,\"sha256\":\"7f279773a4f6ef5173abbc5bbcfc3a0f5855e7ad20b5a74085ea1fc301d46df1\",\"minSupported\":\"0.2.0\",\"critical\":false,\"brokenVersions\":[]}",
+  "sig": "jf8PAjvLBFEEULYAkP5TbKvKFi95eiZQ3pow1sB10vrpdApP6OEmRIJOw4QJppoBF5TzJ0mAEO7Inh14KFmACA"
+}
